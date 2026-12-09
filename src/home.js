@@ -5,7 +5,7 @@ function loadHomePage () {
     const homeContent = document.createElement("div");
 
     title.textContent = "The Great Kechito's Restaurant";
-    description.textContent = "Welcome to The Great Kechito's Restaurant! This is the restaurant founded by Kechito, get ready to have the best food you've ever had in your life!";
+    description.textContent = "Welcome to The Great Kechito's Restaurant! This is the restaurant founded by Kechito, get ready to have the best food you've ever had in your life!";    
 
     homeContent.appendChild(title);
     homeContent.appendChild(description);

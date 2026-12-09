@@ -1,6 +1,7 @@
 import "./styles.css";
 import { loadHomePage } from "./home.js";
 import { loadMenuPage } from "./menu.js";
+import { loadAboutPage } from "./about.js";
 
 (() => {
     const content = document.getElementById("content");
@@ -11,7 +12,7 @@ import { loadMenuPage } from "./menu.js";
         content.textContent = "";
         if (e.target.textContent === "Home") loadHomePage();
         if (e.target.textContent === "Menu") loadMenuPage();
-        if (e.target.textContent === "About") ;
+        if (e.target.textContent === "About") loadAboutPage();
     }
 
     tabButtons.forEach((button) => {
