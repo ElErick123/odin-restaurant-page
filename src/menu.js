@@ -47,6 +47,7 @@ function loadMenuPage () {
         card.appendChild(cardDescriptionElement);
         const sectionNameFormatted = sectionName.slice(1);
         card.classList.add(`${sectionNameFormatted}-cell`);
+        card.classList.add("cell");
         sectionToAddCard.appendChild(card);
     };
 
