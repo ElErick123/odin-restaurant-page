@@ -1,3 +1,15 @@
+:root {
+    --bg: rgb(19, 12, 10);
+    --bg-card: rgb(20, 15, 11);
+    --gold-text: rgb(213, 187, 138);
+    --gold: rgb(172, 147, 113);
+    --text: rgb(224, 208, 191);
+    --text-muted: rgb(95, 83, 71);
+    --border: rgb(44, 28, 11);
+    --cell-border: rgb(39, 30, 22);
+    --line: rgb(70, 61, 37);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -21,12 +33,14 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 10px 50px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid var(--border);
+    background-color: var(--bg);
 }
 
 header span {
-    font-family: "DM Serif Display";
+    font-family: "Cormorant Garamond";
     font-size: 1.4rem;
+    color: var(--text);
 }
 
 header nav {
@@ -41,6 +55,13 @@ header nav button {
     font-size: 0.85rem;
     border: none;
     background-color: transparent;
+    cursor: pointer;
+    transition: 0.2s ease;
+    color: var(--text);
+}
+
+header nav button:hover {
+    filter: opacity(0.8);
 }
 
 .content {
@@ -59,14 +80,21 @@ header nav button {
     justify-content: center;
     height: 100%;
     width: 100%;
+    background-image:
+            linear-gradient(rgba(0, 0, 0, 0.6)),
+            url("./img/restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .home-content h1 {
     font-size: 5rem;
+    color: var(--text);
 }
 
 .home-content p {
-    color: rgba(0, 0, 0, 0.8);
+    color: rgb(167, 154, 135);
 }
 
 /*SECTION 3: MENU PAGE*/
@@ -79,6 +107,13 @@ header nav button {
     width: 100%;
     padding: 50px;
     gap: 50px;
+    background-color: var(--bg-card);
+}
+
+.menu-content h1 {
+    font-family: "Cormorant Garamond";
+    font-size: 3rem;
+    color: var(--text);
 }
 
 .menu-content section {
@@ -87,9 +122,16 @@ header nav button {
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    gap: 20px;
+    gap: 50px;
     padding: 100px 0;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.2)
+    border-bottom: 1px solid var(--border);
+}
+
+.menu-content section h2 {
+    font-family: "Cormorant Garamond";
+    font-style: italic;
+    color: var(--gold);
+    font-size: 2rem;
 }
 
 .menu-content section > div {
@@ -105,12 +147,74 @@ header nav button {
     justify-content: flex-start;
     width: 500px;
     padding-bottom: 10px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.2)
+    border-bottom: 1px solid var(--cell-border);
+    gap: 5px;
 }
 
-.menu-content section div .cell div {
+.menu-content section div .cell > div {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.menu-content section div .cell > div div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1px;
+    width: 100%;
+    margin: 0px 10px;
+    background-color: var(--line);
+}
+
+.menu-content section div .cell > div h3 {
+    white-space: nowrap;
+    font-family: "Cormorant Garamond";
+    color: var(--text);
+    font-size: 1.25rem;
+}
+
+.menu-content section div .cell > div span {
+    color: var(--gold);
+}
+
+.menu-content section div .cell p {
+    color: var(--text-muted)
+}
+
+
+/*SECTION 4: ABOUT PAGE*/
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-card);
+}
+
+.about-content h1 {
+    font-size: 3rem;
+    font-family: "Cormorant Garamond";
+    color: var(--gold-text);
+}
+
+.about-content .about-cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-content .about-cell h2 {
+    margin-bottom: 10px;
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.about-content .about-cell span {
+    color: var(--text);
 }

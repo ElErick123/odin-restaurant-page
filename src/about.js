@@ -22,13 +22,13 @@ function loadAboutPage () {
         divElement.appendChild(titleElement);
         divElement.appendChild(nameElement);
         divElement.appendChild(emailElement);
-        divElement.classList.add(title);
+        divElement.classList.add("about-cell");
         aboutContent.appendChild(divElement);
     };
 
-    addInfo("Phone-Number", "3587349276", "");
+    addInfo("Phone Number", "3587349276", "");
     addInfo("Owner", "Kechito", "kechito@gmail.com");
-    addInfo("Manager", "Channel", "Channel@gmail.com");
+    addInfo("Manager", "Channel", "channel@gmail.com");
     addInfo("Chef", "Erick", "erick@gmail.com");
 };
 

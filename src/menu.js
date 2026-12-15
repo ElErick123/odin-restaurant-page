@@ -32,6 +32,7 @@ function loadMenuPage () {
     const addCard = (sectionName, cardName, cardPrice, cardDescription) => {
         const card = document.createElement("div");
         const cardNameElement = document.createElement("h3");
+        const line = document.createElement("div");
         const cardPriceElement = document.createElement("span");
         const cardDescriptionElement = document.createElement("p");
         const cardInfo = document.createElement("div");
@@ -42,6 +43,7 @@ function loadMenuPage () {
         cardDescriptionElement.textContent = cardDescription;
 
         cardInfo.appendChild(cardNameElement);
+        cardInfo.appendChild(line);
         cardInfo.appendChild(cardPriceElement);
         card.appendChild(cardInfo);
         card.appendChild(cardDescriptionElement);
